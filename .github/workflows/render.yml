@@ -1,0 +1,47 @@
+name: render
+# Renders Tech Inside Everything shots on GitHub's free cloud machines (CPU + software OpenGL), one job per shot.
+# Trigger: push a change to queue.txt (one line per video folder, optionally followed by shot ids), or run manually.
+# Output: each shot becomes <tag>_<sid>.mp4 (+ timing) attached to the GitHub Release "render-<tag>".
+on:
+  push:
+    paths: ["queue.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 cloud/plan.py
+  render:
+    needs: plan
+    if: needs.plan.outputs.matrix != '{"include": []}'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-3.6.23-linux-x64
+      - name: Setup (Blender 3.6.23 + virtual display + ffmpeg)
+        run: bash cloud/setup.sh
+      - name: Render ${{ matrix.video }} ${{ matrix.sid }}
+        run: bash cloud/render_shot.sh "${{ matrix.video }}" "${{ matrix.sid }}" "${{ matrix.tag }}"
+      - name: Upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "render-${{ matrix.tag }}" "out/${{ matrix.tag }}_${{ matrix.sid }}.mp4" "out/${{ matrix.tag }}_${{ matrix.sid }}_timing.txt" --clobber

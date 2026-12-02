@@ -1,0 +1,1092 @@
+{
+ "title": "Why Can't Anyone Else Make Laptop Processors? 💻",
+ "video": "03",
+ "version": 1,
+ "hook": "Two companies make the brain of almost every Windows laptop.",
+ "arc": "HOOK two companies make the brain of almost every Windows laptop → nobody else allowed, not because it's hard (contrarian) → A [?] FROM 1981 + the secret way out (tease) → the LANGUAGE x86 (every app) → other chips can't read it → Intel owns it (1978, ~1,600 patents) → why AMD: IBM 1981 second source → the TRAP: $1.25B 2009 deal dies if AMD is sold → HANDCUFFS: Intel needs AMD's 64-bit → EXIT: Apple 2020 new language + translator → Microsoft/Qualcomm 2024 → PAYOFF only chips that pretend → LOOP.",
+ "cover": "Giant padlock on a glowing laptop chip, brand frame. Text: ONLY 2 ALLOWED.",
+ "style": "Reference techniques used: Cleo fast cuts (avg 1.8 s) + number badges; shirusekaii build-it voice, lowercase black/white-outline labels, eased glides; Mildly Elsewhere whip-blur transitions + cutaways; Zack seamless dive-inside transitions (screen → city); DecodingYT stat cards + a named framework ('the empty city trap'). The visual changes every 1.5–3 s; every element enters with motion + SFX; captions 2–4 words.",
+ "models": {
+  "reused": [
+   "tiny_person_rigged",
+   "gate_barrier",
+   "podium",
+   "rubber_stamp",
+   "money_cannon",
+   "money_bundle",
+   "book_stack",
+   "baby_robot",
+   "gaming_laptop",
+   "typewriter",
+   "Cog"
+  ],
+  "new_tripo": {
+   "cpu_chip": "hero chip (reusable #06)",
+   "giant_padlock": "hook + loop",
+   "vintage_pc_1981": "1981 deal",
+   "judge_gavel": "court fights",
+   "handcuffs": "Intel ↔ AMD",
+   "silver_laptop": "Apple's escape"
+  },
+  "credits_estimate": "6 models × ~25 credits ≈ 150 of ~2,000"
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "HOOK",
+   "speed": 1.0,
+   "pause": 0.45,
+   "vo": "Two companies make the brain of almost every Windows laptop.",
+   "text": "2 COMPANIES · INTEL · AMD",
+   "music": "tense pulse from frame 1",
+   "sfx": "padlock slam + sparks → low drone",
+   "src": "Mercury Research: x86 ≈ 86% of PC chips (Q1 2026)",
+   "shots": [
+    {
+     "w": 1.1,
+     "kind": "3d",
+     "visual": "Frame 1: a giant steel padlock slams shut around a glowing laptop chip sitting on a green motherboard. Sparks fly, the camera is already slamming in.",
+     "camera": "fast push-in from high 3/4 to the chip, moving on frame 1",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       170,
+       470,
+       200,
+       160,
+       "CPU"
+      ],
+      [
+       "circle",
+       270,
+       430,
+       110
+      ],
+      [
+       "label",
+       270,
+       200,
+       "2 companies"
+      ]
+     ],
+     "models": "cpu_chip (NEW) + giant_padlock (NEW) + motherboard (procedural PCB)",
+     "txa": "slam",
+     "sfx": [
+      "Metal_Strike_hit01@0.0"
+     ],
+     "vfx": "Spark burst, chip glow, motion-blurred push"
+    },
+    {
+     "w": 1.0,
+     "kind": "3d",
+     "visual": "Pull back: two tiny guards stand on either side of the locked chip, each holding a giant key. Tags float over them: INTEL (blue) and AMD (red), plain text, no logos.",
+     "camera": "pull back and rise",
+     "trans": "whip",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       200,
+       480,
+       140,
+       120,
+       "CPU"
+      ],
+      [
+       "person",
+       140,
+       560
+      ],
+      [
+       "person",
+       400,
+       560
+      ],
+      [
+       "label",
+       140,
+       420,
+       "Intel"
+      ],
+      [
+       "label",
+       400,
+       420,
+       "AMD"
+      ]
+     ],
+     "models": "cpu_chip + giant_padlock + tiny_person_rigged ×2",
+     "txa": "tag",
+     "sfx": [],
+     "vfx": "Rim light on the guards"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "beat": "CONTRARIAN",
+   "speed": 0.9,
+   "pause": 0.5,
+   "vo": "And nobody else is allowed to. Not because it's hard.",
+   "text": "nobody else · hard? ✗",
+   "music": "pulse",
+   "sfx": "barrier slam",
+   "src": "VIA/Zhaoxin: a tiny China-only licensee (footnote)",
+   "shots": [
+    {
+     "w": 1.1,
+     "kind": "3d",
+     "visual": "A third tiny person walks up carrying a shiny chip. A barrier arm slams down in front of them.",
+     "camera": "low angle, side on",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "person",
+       160,
+       600
+      ],
+      [
+       "rect",
+       260,
+       560,
+       260,
+       20,
+       "BARRIER"
+      ],
+      [
+       "rect",
+       360,
+       480,
+       120,
+       100,
+       "CPU"
+      ]
+     ],
+     "models": "tiny_person_rigged + gate_barrier (reused) + cpu_chip",
+     "txa": "tag",
+     "sfx": [
+      "Metal_Hits_and_Stop_hit01@0.45"
+     ],
+     "vfx": "Dust puff on the slam"
+    },
+    {
+     "w": 1.0,
+     "kind": "3d",
+     "visual": "Cog spins beside an exploded chip that assembles itself in a second. A big tag: 'hard to build?' with a red ✗.",
+     "camera": "medium, slow orbit",
+     "trans": "whip",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "cog",
+       380,
+       650,
+       120,
+       "tilt"
+      ],
+      [
+       "rect",
+       150,
+       480,
+       160,
+       140,
+       "CPU"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "hard? ✗"
+      ]
+     ],
+     "models": "cpu_chip + Cog",
+     "txa": "pop",
+     "sfx": [],
+     "vfx": "Parts snap together"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "NAME IT + TEASE",
+   "speed": 0.86,
+   "pause": 0.6,
+   "vo": "It's because of a promise from 1981. And one company found the secret way out.",
+   "text": "A [?????] FROM 1981 · the secret way out",
+   "music": "riser → hush",
+   "sfx": "typewriter clack → riser into a door glow",
+   "src": "—",
+   "shots": [
+    {
+     "w": 1.3,
+     "kind": "mixed",
+     "visual": "A dusty 1981 desk lit by a single lamp: the beige computer sits in the dark. A redacted card slams: A [?????] FROM 1981.",
+     "camera": "slow push through dust",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       150,
+       420,
+       240,
+       220,
+       "1981 PC"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "A [?????] FROM 1981"
+      ]
+     ],
+     "models": "vintage_pc_1981 (NEW) + typewriter (reused)",
+     "txa": "slam",
+     "sfx": [
+      "Metal_Strike_hit02@0.3"
+     ],
+     "vfx": "Volumetric lamp light, dust motes, sepia grade"
+    },
+    {
+     "w": 1.2,
+     "kind": "3d",
+     "visual": "A dark wall on the motherboard city; a hidden doorway cracks open and warm light spills out. Tag: the secret way out.",
+     "camera": "slow dolly toward the door",
+     "trans": "black",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       60,
+       260,
+       420,
+       520,
+       "WALL"
+      ],
+      [
+       "rect",
+       220,
+       520,
+       100,
+       200,
+       "DOOR"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "the secret way out"
+      ]
+     ],
+     "models": "procedural wall + door light",
+     "txa": "tag",
+     "sfx": [
+      "synth:riser@0.0"
+     ],
+     "vfx": "God rays through the door gap"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "beat": "THE LANGUAGE",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "Every chip speaks a language. Nearly every Windows app is written in one, called x86.",
+   "text": "x86",
+   "music": "curious pluck",
+   "sfx": "data blips",
+   "src": "x86 = Intel's instruction set (1978)",
+   "shots": [
+    {
+     "w": 1.1,
+     "kind": "mixed",
+     "visual": "Macro on the chip: glowing instruction blocks (MOV, ADD, JMP) float up out of it like speech.",
+     "camera": "macro orbit",
+     "trans": "zoom",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       170,
+       560,
+       200,
+       140,
+       "CPU"
+      ],
+      [
+       "rect",
+       200,
+       300,
+       140,
+       50,
+       "MOV"
+      ],
+      [
+       "rect",
+       250,
+       230,
+       120,
+       50,
+       "ADD"
+      ]
+     ],
+     "models": "cpu_chip + 3D text blocks",
+     "txa": "pop",
+     "sfx": [
+      "Tweeter_Electric_Static_hit01@0.2"
+     ],
+     "vfx": "Emissive glyphs, bloom"
+    },
+    {
+     "w": 1.3,
+     "kind": "3d",
+     "visual": "A library of apps: towering shelves of books, each spine a different app (games, browser, editor). A banner across the shelves: x86.",
+     "camera": "dolly along the shelves",
+     "trans": "whip",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       40,
+       260,
+       140,
+       560,
+       "BOOKS"
+      ],
+      [
+       "rect",
+       360,
+       260,
+       140,
+       560,
+       "BOOKS"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "x86"
+      ]
+     ],
+     "models": "book_stack (reused, instanced)",
+     "txa": "3dtext",
+     "sfx": [],
+     "vfx": "Warm library light, DOF"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "beat": "STAKES",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "A chip that speaks anything else can't read them.",
+   "text": "??? ",
+   "music": "pluck",
+   "sfx": "confused boing",
+   "src": "—",
+   "shots": [
+    {
+     "w": 1.3,
+     "kind": "3d",
+     "visual": "The little robot (a chip that speaks another language) opens a book from the shelf; its face screen shows '???' and it tilts.",
+     "camera": "two-shot, small push",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "circle",
+       270,
+       520,
+       90
+      ],
+      [
+       "rect",
+       330,
+       460,
+       120,
+       90,
+       "BOOK"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "???"
+      ]
+     ],
+     "models": "baby_robot (reused) + book_stack",
+     "txa": "pop",
+     "sfx": [
+      "synth:spring boing@0.4"
+     ],
+     "vfx": "Face screen texture: ???"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "beat": "THE OWNER",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "Intel invented x86 in 1978, and owns about sixteen hundred patents on it.",
+   "text": "1978 · 1,600 PATENTS",
+   "music": "pluck",
+   "sfx": "stamp thuds",
+   "src": "Intel blog, June 2017 (~1,600 x86 patents)",
+   "shots": [
+    {
+     "w": 1.0,
+     "kind": "3d",
+     "visual": "The chip rises on a podium under a spotlight; a 3D '1978' sits beside it.",
+     "camera": "low-angle push",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       200,
+       520,
+       140,
+       160,
+       "PODIUM"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "1978"
+      ]
+     ],
+     "models": "podium + cpu_chip",
+     "txa": "count",
+     "sfx": [],
+     "vfx": "Spotlight, haze"
+    },
+    {
+     "w": 1.3,
+     "kind": "mixed",
+     "visual": "Patent papers rain down and pile into a wall around the podium; a rubber stamp slams PATENTED. Count-up: 1,600 patents.",
+     "camera": "pull back as the pile grows",
+     "trans": "zoom",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       60,
+       520,
+       420,
+       260,
+       "PAPERS"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "1,600"
+      ]
+     ],
+     "models": "rubber_stamp (reused) + paper planes (procedural)",
+     "txa": "count",
+     "sfx": [
+      "Metal_Strike_hit03@0.7"
+     ],
+     "vfx": "Fluttering paper sim (keyed)"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "beat": "WHY AMD",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "So how can AMD? In 1981, IBM wanted Intel's chip for its first PC, but only if a second company could make it too.",
+   "text": "IBM PC · 1981 · SECOND SOURCE",
+   "music": "curious",
+   "sfx": "PC boot beep → key hand-off",
+   "src": "IBM PC second-source deal (signed 1981, executed 1982)",
+   "shots": [
+    {
+     "w": 1.3,
+     "kind": "mixed",
+     "visual": "The beige 1981 PC boots on a desk: green text on the screen. Tag: IBM PC · 1981.",
+     "camera": "slow push to the screen",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       150,
+       380,
+       240,
+       240,
+       "1981 PC"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "IBM PC · 1981"
+      ]
+     ],
+     "models": "vintage_pc_1981",
+     "txa": "type",
+     "sfx": [
+      "synth:power-on chime@0.2"
+     ],
+     "vfx": "CRT glow, scanlines on the screen texture"
+    },
+    {
+     "w": 1.3,
+     "kind": "3d",
+     "visual": "The Intel guard reluctantly hands a second giant key to the AMD guard; a contract with two signatures floats between them. Card: SECOND SOURCE.",
+     "camera": "medium two-shot",
+     "trans": "whip",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "person",
+       160,
+       600
+      ],
+      [
+       "person",
+       380,
+       600
+      ],
+      [
+       "rect",
+       220,
+       380,
+       100,
+       130,
+       "DEAL"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "second source"
+      ]
+     ],
+     "models": "tiny_person_rigged ×2 + key (procedural)",
+     "txa": "card",
+     "sfx": [],
+     "vfx": "Paper glow"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "beat": "THE TRAP",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "They fought for decades. In 2009, Intel paid AMD 1.25 billion dollars, with a trap. If anyone buys AMD, the licence dies.",
+   "text": "$1,250,000,000 · IF AMD IS SOLD → LICENCE ENDS",
+   "music": "tension",
+   "sfx": "gavel → money cannon → paper burn",
+   "src": "AMD/Intel 2009 settlement; AMD 8-K (change of control)",
+   "shots": [
+    {
+     "w": 1.0,
+     "kind": "3d",
+     "visual": "A giant gavel slams on the motherboard between the two guards; chips jump.",
+     "camera": "top-down then tilt",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       200,
+       420,
+       140,
+       200,
+       "GAVEL"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "decades in court"
+      ]
+     ],
+     "models": "judge_gavel (NEW)",
+     "txa": "tag",
+     "sfx": [
+      "Low_Thunder_Rolls_hit02@0.1"
+     ],
+     "vfx": "Impact shake, dust"
+    },
+    {
+     "w": 1.2,
+     "kind": "mixed",
+     "visual": "The money cannon blasts a storm of bills toward the AMD guard. Count-up: $1,250,000,000.",
+     "camera": "side tracking",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       120,
+       500,
+       200,
+       120,
+       "CANNON"
+      ],
+      [
+       "money",
+       360,
+       420
+      ],
+      [
+       "label",
+       270,
+       200,
+       "$1.25 billion"
+      ]
+     ],
+     "models": "money_cannon + money_bundle (reused)",
+     "txa": "count",
+     "sfx": [
+      "Coins_Shuffling_hit01@0.2"
+     ],
+     "vfx": "Bill particles"
+    },
+    {
+     "w": 1.3,
+     "kind": "mixed",
+     "visual": "Close-up on the contract: a clause highlights itself: 'If AMD is sold → licence ends'. The page edge starts to burn.",
+     "camera": "macro slide along the text",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       100,
+       300,
+       340,
+       440,
+       "CONTRACT"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "licence ends"
+      ]
+     ],
+     "models": "paper plane with contract texture (procedural)",
+     "txa": "mask",
+     "sfx": [
+      "synth:glitch@0.6"
+     ],
+     "vfx": "Highlight sweep, ember edge"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "beat": "HANDCUFFS",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "And Intel can't let go either. Its chips run on AMD's 64-bit design. They're handcuffed together.",
+   "text": "64-BIT = AMD's (2003) · handcuffed",
+   "music": "tension",
+   "sfx": "handcuff click",
+   "src": "AMD64 (Opteron, 2003) → Intel 64",
+   "shots": [
+    {
+     "w": 1.2,
+     "kind": "mixed",
+     "visual": "Two chips (blue tag, red tag) on the board; a card '64-bit: AMD, 2003' pops over the red one.",
+     "camera": "medium push",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       100,
+       480,
+       140,
+       120,
+       "INTEL"
+      ],
+      [
+       "rect",
+       300,
+       480,
+       140,
+       120,
+       "AMD"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "64-bit = AMD's"
+      ]
+     ],
+     "models": "cpu_chip ×2",
+     "txa": "card",
+     "sfx": [],
+     "vfx": "Rim lights blue / red"
+    },
+    {
+     "w": 1.2,
+     "kind": "3d",
+     "visual": "Giant handcuffs snap shut linking the two chips; the camera orbits as they tug against each other.",
+     "camera": "orbit",
+     "trans": "whip",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       80,
+       480,
+       140,
+       120,
+       "CHIP"
+      ],
+      [
+       "rect",
+       320,
+       480,
+       140,
+       120,
+       "CHIP"
+      ],
+      [
+       "rect",
+       220,
+       520,
+       100,
+       30,
+       "CUFFS"
+      ]
+     ],
+     "models": "handcuffs (NEW) + cpu_chip ×2",
+     "txa": "tag",
+     "sfx": [
+      "Metal_Strike_hit04@0.3"
+     ],
+     "vfx": "Chain clink"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "beat": "THE EXIT",
+   "speed": 0.84,
+   "pause": 0.55,
+   "vo": "So how did Apple escape? New chips with a different language, plus a translator that rewrites old apps on the fly.",
+   "text": "2020 · TRANSLATOR",
+   "music": "bright lift",
+   "sfx": "door whoosh → page flips",
+   "src": "Apple M1 + Rosetta 2 (Nov 2020)",
+   "shots": [
+    {
+     "w": 1.2,
+     "kind": "3d",
+     "visual": "A sleek silver laptop glides past the locked chip and straight through the glowing secret door. Tag: 2020.",
+     "camera": "tracking alongside",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       120,
+       460,
+       220,
+       140,
+       "LAPTOP"
+      ],
+      [
+       "rect",
+       360,
+       380,
+       100,
+       220,
+       "DOOR"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "2020"
+      ]
+     ],
+     "models": "silver_laptop (NEW) + door",
+     "txa": "tag",
+     "sfx": [
+      "Swoosh_hit01@0.3"
+     ],
+     "vfx": "Light spill, motion blur"
+    },
+    {
+     "w": 1.4,
+     "kind": "mixed",
+     "visual": "Beyond the door: the little robot translator takes an x86 book in one hand and hands out glowing new pages in the other, fast.",
+     "camera": "push in on the robot",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "circle",
+       270,
+       520,
+       90
+      ],
+      [
+       "rect",
+       100,
+       480,
+       100,
+       120,
+       "x86"
+      ],
+      [
+       "rect",
+       340,
+       480,
+       100,
+       120,
+       "NEW"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "translator"
+      ]
+     ],
+     "models": "baby_robot + book_stack",
+     "txa": "pop",
+     "sfx": [
+      "synth:sparkle@0.5"
+     ],
+     "vfx": "Page particles, glow"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "beat": "COPYCATS",
+   "speed": 0.86,
+   "pause": 0.55,
+   "vo": "In 2024, Microsoft and Qualcomm copied the trick.",
+   "text": "2024",
+   "music": "bright",
+   "sfx": "door whoosh",
+   "src": "Snapdragon X + Prism (June 2024)",
+   "shots": [
+    {
+     "w": 1.2,
+     "kind": "3d",
+     "visual": "A second laptop (the gaming laptop) follows through the secret door; the door glows brighter. Tag: 2024.",
+     "camera": "wide, locked",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       120,
+       460,
+       220,
+       140,
+       "LAPTOP"
+      ],
+      [
+       "rect",
+       360,
+       380,
+       100,
+       220,
+       "DOOR"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "2024"
+      ]
+     ],
+     "models": "gaming_laptop (reused) + door",
+     "txa": "tag",
+     "sfx": [],
+     "vfx": "Door bloom"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "beat": "PAYOFF + LOOP",
+   "speed": 0.84,
+   "pause": 0.4,
+   "vo": "So nobody else can make x86 chips. Only chips that pretend. That's why two companies still make the brain of almost every Windows laptop.",
+   "text": "chips that pretend",
+   "music": "music drops on 'pretend', then the hook pulse returns",
+   "sfx": "—",
+   "src": "—",
+   "shots": [
+    {
+     "w": 1.2,
+     "kind": "mixed",
+     "visual": "Wide over the motherboard city: the locked chip with its two guards on one side, the glowing door on the other. Card: 'chips that pretend'.",
+     "camera": "crane up",
+     "trans": "cut",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       100,
+       480,
+       140,
+       120,
+       "LOCK"
+      ],
+      [
+       "rect",
+       360,
+       380,
+       100,
+       220,
+       "DOOR"
+      ],
+      [
+       "label",
+       270,
+       200,
+       "chips that pretend"
+      ]
+     ],
+     "models": "all",
+     "txa": "stack",
+     "sfx": [],
+     "vfx": "Sunset key light"
+    },
+    {
+     "w": 1.3,
+     "kind": "3d",
+     "visual": "Crane down onto the padlocked chip, ending on the exact frame-1 camera (seamless loop).",
+     "camera": "crane down to the s01a camera",
+     "trans": "loop",
+     "sketch": [
+      [
+       "bg"
+      ],
+      [
+       "rect",
+       170,
+       470,
+       200,
+       160,
+       "CPU"
+      ],
+      [
+       "circle",
+       270,
+       430,
+       110
+      ]
+     ],
+     "models": "cpu_chip + giant_padlock",
+     "txa": "",
+     "sfx": [],
+     "vfx": "Matches s01a frame 1"
+    }
+   ]
+  }
+ ],
+ "caption_fixes": {
+  "$1 .25": "$1.25",
+  "1 ,600": "1,600",
+  "x 86": "x86",
+  "X86": "x86",
+  "x86.": "x86.",
+  "1.25": "1.25",
+  "64 -bit": "64-bit",
+  "64-bit": "64-bit",
+  "licence": "licence",
+  "license": "licence"
+ },
+ "v4": {
+  "look": "Premium toy-world realism: Tripo PBR textures as-is, EEVEE (Blender 3.6) with soft shadows, AO, bloom, SSR on glass/metal, shallow DOF on macros, volumetric light shafts in hero shots, motion blur on every whip. Post: subtle film grain, 1-px chromatic aberration on impacts, brand grade (navy shadows #0B1026, warm highlights, yellow #FFC000 accents).",
+  "text_anims": {
+   "pop": "Pop-scale with overshoot (0 → 115% → 100% in 0.18 s), white Arial Black, 8 px black outline, soft drop shadow",
+   "type": "Typewriter, 1 char / 2 frames, blinking cursor, key-click SFX per char",
+   "mask": "Mask-wipe reveal left→right behind a cyan bar that slides off",
+   "count": "Count-up ticker (ease-out, 0.8 s), digits roll vertically, tick SFX",
+   "marker": "Yellow highlighter sweep behind the key word (0.25 s), then the word pops",
+   "slam": "Stamp slam: drops from 140% with motion blur, 2-frame camera shake, dust puff",
+   "stack": "Kinetic stack: words drop in one by one on the beat, each pushing the last up",
+   "glitch": "Glitch-in: RGB split + 3 horizontal slice offsets for 4 frames, then clean",
+   "3dtext": "Extruded 3D text inside the Blender scene (bevelled, brand yellow, lit by the scene)",
+   "tag": "Lowercase label on a black pill with a white outline (shirusekaii), slides in 12 px + fades",
+   "card": "Stat card: rounded navy card with a cyan edge glow scales in with overshoot, number counts up"
+  },
+  "transitions": {
+   "whip": "Whip-pan with directional motion blur (6 frames) + swoosh",
+   "zoom": "Zoom-through: push into a surface until it fills frame, emerge in the next scene",
+   "dive": "Seamless dive (Zack-style): camera flies INTO the screen and comes out inside the city",
+   "match": "Match-cut: same shape/position carries across the cut",
+   "flash": "Light-leak flash (warm white, 4 frames) on the music hit",
+   "glitch": "Glitch-cut: 3 frames of RGB split + static SFX",
+   "mask": "Shape-mask wipe: an app-tile shape scales up to reveal the next shot",
+   "black": "Smash-cut to near-black + music cut (silence = emphasis)",
+   "spin": "Spin-whip: 90° roll blur into the next shot",
+   "cut": "Hard cut on the beat",
+   "continuous": "No cut: one continuous camera move (oner)",
+   "loop": "Seamless loop: the last frame equals frame 1"
+  },
+  "captions": "Word-pop captions (2–4 words, Arial Black, white with black outline, key words yellow) from voice/words.json, lower-third safe zone",
+  "music": "music/music_plan.md cue sheet (5 YouTube Audio Library tracks, no attribution needed); voice −16 LUFS on top, music −22 dB ducked"
+ }
+}
