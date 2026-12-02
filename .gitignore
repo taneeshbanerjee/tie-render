@@ -1,5 +1,5 @@
-out/
-blender/
+/out/
+/blender/
 *.tar.xz
 __pycache__/
 Videos/*/production/renders/
