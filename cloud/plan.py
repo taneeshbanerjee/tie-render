@@ -24,6 +24,9 @@ for line in open(os.path.join(ROOT, "queue.txt"), encoding="utf-8"):
         if f"{tag}_{sid}.mp4" not in have:
             inc.append({"video": video, "sid": sid, "tag": tag})
 m = json.dumps({"include": inc})
-print(m)
-with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as fh:
-    fh.write(f"matrix={m}\n")
+print("shots to render:", len(inc), [x["sid"] for x in inc])
+with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+    fh.write("matrix=" + m + "
+")
+    fh.write("count=" + str(len(inc)) + "
+")

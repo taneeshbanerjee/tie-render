@@ -25,7 +25,7 @@ jobs:
         run: python3 cloud/plan.py
   render:
     needs: plan
-    if: needs.plan.outputs.count != '0'
+    if: needs.plan.outputs.count != '0' && needs.plan.outputs.count != ''
     runs-on: ubuntu-latest
     timeout-minutes: 355
     strategy:
