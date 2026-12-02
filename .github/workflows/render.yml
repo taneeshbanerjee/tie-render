@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.m.outputs.matrix }}
+      count: ${{ steps.m.outputs.count }}
     steps:
       - uses: actions/checkout@v4
       - id: m
@@ -24,7 +25,7 @@ jobs:
         run: python3 cloud/plan.py
   render:
     needs: plan
-    if: needs.plan.outputs.matrix != '{"include": []}'
+    if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 355
     strategy:
