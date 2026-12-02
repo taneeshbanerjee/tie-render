@@ -26,7 +26,5 @@ for line in open(os.path.join(ROOT, "queue.txt"), encoding="utf-8"):
 m = json.dumps({"include": inc})
 print("shots to render:", len(inc), [x["sid"] for x in inc])
 with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
-    fh.write("matrix=" + m + "
-")
-    fh.write("count=" + str(len(inc)) + "
-")
+    fh.write("matrix=" + m + chr(10))
+    fh.write("count=" + str(len(inc)) + chr(10))
