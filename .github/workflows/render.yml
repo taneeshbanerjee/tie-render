@@ -43,6 +43,12 @@ jobs:
       - name: Render ${{ matrix.video }} ${{ matrix.sid }}
         run: bash cloud/render_shot.sh "${{ matrix.video }}" "${{ matrix.sid }}" "${{ matrix.tag }}"
       - name: Upload to release
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "render-${{ matrix.tag }}" "out/${{ matrix.tag }}_${{ matrix.sid }}.mp4" "out/${{ matrix.tag }}_${{ matrix.sid }}_timing.txt" --clobber
+        run: |
+          mkdir -p out
+          [ -f out/log.txt ] && tail -c 60000 out/log.txt > "out/${{ matrix.tag }}_${{ matrix.sid }}_log.txt" || echo "no blender log" > "out/${{ matrix.tag }}_${{ matrix.sid }}_log.txt"
+          for f in "out/${{ matrix.tag }}_${{ matrix.sid }}.mp4" "out/${{ matrix.tag }}_${{ matrix.sid }}_timing.txt" "out/${{ matrix.tag }}_${{ matrix.sid }}_log.txt"; do
+            [ -f "$f" ] && gh release upload "render-${{ matrix.tag }}" "$f" --clobber || true
+          done

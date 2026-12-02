@@ -3,6 +3,7 @@
 VIDEO="$1"; SID="$2"; TAG="$3"
 set -u
 mkdir -p out
+echo "blender: $(ls -la blender/blender 2>&1)"; ./blender/blender --version 2>&1 | head -3
 START=$(date +%s)
 export TIE_SAMPLES=8
 xvfb-run -a -s "-screen 0 1280x720x24" ./blender/blender -b --python "Videos/$VIDEO/production/blender/shots.py" -- "$SID" 2>&1 | tee "out/log.txt" | grep -E "Saved:|DONE|FAIL|Error" | tail -40
